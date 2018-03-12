@@ -1,9 +1,7 @@
 Welcome to the swargamjahnavi wiki!
 
 <html>
-<title>
 wiki 
-<\title>
 <head>
 swargamjahnavi
 <\head>
