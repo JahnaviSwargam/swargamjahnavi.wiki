@@ -2,7 +2,7 @@ Welcome to the swargamjahnavi wiki!
 
 <html>
 <title>
-wiki h1
+wiki 
 <\title>
 <head>
 swargamjahnavi
